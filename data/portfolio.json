@@ -1,0 +1,71 @@
+{
+    "timelineNodes": [
+        {
+            "id": "exp-1",
+            "type": "experience",
+            "title": "Summer Intern, Athena Guard",
+            "organization": "Grant Thornton",
+            "coordinates": [
+                -5,
+                0,
+                -5
+            ],
+            "description": "Worked on enterprise security initiatives.",
+            "tags": [
+                "Cybersecurity",
+                "Architecture"
+            ]
+        },
+        {
+            "id": "proj-1",
+            "type": "project",
+            "title": "Embrace Spectrum",
+            "organization": "Independent",
+            "coordinates": [
+                0,
+                2,
+                -10
+            ],
+            "description": "Developed an AI-powered platform designed to support neurodiverse individuals.",
+            "tags": [
+                "Machine Learning",
+                "Next.js",
+                "UI/UX"
+            ]
+        },
+        {
+            "id": "proj-2",
+            "type": "project",
+            "title": "AI-Security Posture Management",
+            "organization": "Product Feature",
+            "coordinates": [
+                4,
+                -1,
+                -15
+            ],
+            "description": "Designed UI wireframes and integrated AI-SPM features into a cybersecurity product.",
+            "tags": [
+                "Figma",
+                "UI/UX",
+                "Security"
+            ]
+        },
+        {
+            "id": "proj-3",
+            "type": "project",
+            "title": "Port-Wise Trade Intelligence Dashboard",
+            "organization": "HPCL",
+            "coordinates": [
+                8,
+                1,
+                -20
+            ],
+            "description": "Conducted time-series forecasting for petroleum derivative trade to identify market gaps.",
+            "tags": [
+                "Data Analytics",
+                "Time-Series",
+                "Python"
+            ]
+        }
+    ]
+}
